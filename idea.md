@@ -1,0 +1,13 @@
+Problem: Beginners, privacy-conscious users, and healthcare workers (like Dylan Asdale, a registered nurse) cannot easily find free AI tools that run locally without requiring internet access or sending data to the cloud. Discovery is fragmented across GitHub repositories, blog posts, and forums, with no centralized, verified guide. Users waste hours testing tools that either require connectivity, have opaque data policies, or are too technical for non-engineers. Healthcare workers specifically need offline-capable tools due to network restrictions in clinical settings.
+
+Who: Dylan Asdale (founder, Asdale Dynamics, LLC, Indiana, formed Oct 2026) — nurse-turned-AI author building "The Massive AI Manual" and hub at dylanasdale.github.io. Also targeting: AI beginners, privacy advocates, small business owners, KDP authors, healthcare workers needing education-focused AI aids, and anyone who cannot or will not rely on cloud-based AI services.
+
+Today: They cope by manually searching GitHub stars/topics, using limited free tiers of cloud tools that still require internet, or paying for subscriptions they don't fully trust. Some resort to running web UIs through VPNs or ad-hoc scripts. This is time-consuming, often results in abandoned toolkits, and creates privacy risks when sensitive data (even if just prompts) leaves the device.
+
+Alternatives: 
+1. AlternativeTo.net — shows alternatives to commercial software but almost all results are cloud/SaaS; no filtering for local-first/offline AI tools; focused on mainstream apps, not niche productivity utilities.
+2. GitHub "awesome-ai-prompts" or similar topic pages — uncurated collections that grow organically; beginners cannot separate well-maintained, working tools from abandoned stubs; no step-by-step setup guides; often cloud-dependent.
+
+Why this wins: A curated, verified directory of only truly offline/local-first AI productivity tools, categorized by use case (TTS for reading assistance, local prompt libraries, privacy-focused task automators, low-energy workflow generators). Each entry includes a step-by-step setup guide, verified offline functionality, and MIT-license compliance. No cloud requirement. Specifically tailored for the Asdale Dynamics audience: beginners, authors, healthcare workers, and small-business owners who need privacy, reliability, and zero-cost tools that work without an internet connection.
+
+VERDICT: BUILD
